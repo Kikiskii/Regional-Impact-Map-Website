@@ -1,0 +1,36 @@
+body{
+    background-color: rgb(24, 39, 9);
+    font-family: 'Times New Roman', Times, serif;
+}
+h1{
+    color: rgb(240, 228, 202);
+}
+button{
+    background-color: rgb(72, 93, 51); 
+    color: rgb(157, 255, 157);
+    font-family: 'Times New Roman', Times, serif;
+    font-size: x-large;
+}
+.sources-button{
+    position: fixed;
+    top: 10px;
+    right: 10px;
+}
+button:hover{
+    background-color: rgb(93, 59, 215);
+    box-shadow: 0px 0px 5px greenyellow;
+    cursor: pointer;
+}
+button:active{
+    color:aqua
+}
+.sources-header{
+    position: relative;
+    top: -57px;
+    right: -120px;
+}
+.main-header{
+    position: relative;
+    top: -18px;
+    right: 2px;
+}
